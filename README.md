@@ -22,9 +22,9 @@ cd SWTechnologies-Backend
 npm install
 npm run seed
 npm run dev
+
 🔐 Admin Credentials
 Email: admin@swtechnologies.com
-
 Password: Admin@123456
 
 Backend API for SW Technologies 🚀
